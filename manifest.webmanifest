@@ -1,0 +1,18 @@
+{
+  "name": "Simulador Interactivo Ascenso de Categoría",
+  "short_name": "Simulador 2026",
+  "description": "Simulador con preguntas, AJAX y lectura por voz para ascenso de categoría del Magisterio boliviano.",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#eef7ff",
+  "theme_color": "#0b3b84",
+  "lang": "es-BO",
+  "icons": [
+    {
+      "src": "icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

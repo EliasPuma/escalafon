@@ -1,0 +1,377 @@
+[
+  {
+    "id": 1,
+    "categoria": "Reglamento del Escalafón",
+    "dificultad": "Básico",
+    "pregunta": "Según el artículo 1, ¿qué es el Escalafón Nacional del Servicio de Educación?",
+    "opciones": [
+      "Un registro sistemático, permanente y centralizado de datos personales y profesionales.",
+      "Una evaluación oral aplicada solo a directores de unidades educativas.",
+      "Un calendario anual de actividades pedagógicas del Ministerio de Educación.",
+      "Una lista voluntaria de docentes sin efectos administrativos."
+    ],
+    "correcta": 0,
+    "fundamento": "Artículo 1",
+    "explicacion": "El Escalafón es un registro sistemático, permanente y centralizado de datos personales y profesionales de maestros y funcionarios del servicio educativo."
+  },
+  {
+    "id": 2,
+    "categoria": "Finalidades",
+    "dificultad": "Básico",
+    "pregunta": "¿Cuál de las siguientes es una finalidad del Escalafón Nacional del Servicio de Educación?",
+    "opciones": [
+      "Eliminar la continuidad de los maestros en el servicio.",
+      "Establecer la Escala de Categoría y la Escala Jerárquica.",
+      "Sustituir todos los concursos de méritos por sorteo.",
+      "Registrar únicamente datos económicos de los estudiantes."
+    ],
+    "correcta": 1,
+    "fundamento": "Artículo 2",
+    "explicacion": "El artículo 2 indica que una finalidad es establecer la Escala de Categoría y la Escala Jerárquica para la carrera docente y administrativa."
+  },
+  {
+    "id": 3,
+    "categoria": "Servicio de Educación",
+    "dificultad": "Básico",
+    "pregunta": "De acuerdo con el artículo 4, ¿qué sectores comprende el Servicio de Educación?",
+    "opciones": [
+      "Sector urbano y sector rural.",
+      "Sector técnico y sector universitario.",
+      "Sector docente y sector administrativo.",
+      "Sector fiscal y sector privado exclusivamente."
+    ],
+    "correcta": 2,
+    "fundamento": "Artículo 4",
+    "explicacion": "El servicio de Educación comprende dos sectores: el docente y el administrativo."
+  },
+  {
+    "id": 4,
+    "categoria": "Ingreso al servicio",
+    "dificultad": "Básico",
+    "pregunta": "Para ingresar al sector docente y ejercer el magisterio fiscal, ¿qué edad exige el artículo 5?",
+    "opciones": [
+      "No menos de 16 ni más de 45 años.",
+      "No menos de 18 ni más de 50 años.",
+      "No menos de 21 ni más de 60 años.",
+      "No existe ningún límite de edad."
+    ],
+    "correcta": 1,
+    "fundamento": "Artículo 5",
+    "explicacion": "El artículo 5 exige tener no menos de 18 ni más de 50 años de edad."
+  },
+  {
+    "id": 5,
+    "categoria": "Clases de maestros",
+    "dificultad": "Básico",
+    "pregunta": "Según el artículo 7, ¿cuáles son las tres clases de maestros reconocidas por preparación y experiencia profesional?",
+    "opciones": [
+      "Directores, inspectores y asesores.",
+      "Iniciales, primarios y secundarios.",
+      "Normalistas, titulares e interinos.",
+      "Administrativos, técnicos y auxiliares."
+    ],
+    "correcta": 2,
+    "fundamento": "Artículo 7",
+    "explicacion": "El Reglamento reconoce tres clases de maestros: normalistas, titulares e interinos."
+  },
+  {
+    "id": 6,
+    "categoria": "Clases de maestros",
+    "dificultad": "Intermedio",
+    "pregunta": "¿Quiénes son considerados maestros interinos según el artículo 9?",
+    "opciones": [
+      "Quienes tienen formación pedagógica regular y certificado profesional.",
+      "Quienes carecen de formación pedagógica regular e ingresan provisionalmente por emergencia.",
+      "Quienes ya aprobaron el examen de capacidad después de diez años.",
+      "Quienes solo cumplen funciones administrativas en el Ministerio."
+    ],
+    "correcta": 1,
+    "fundamento": "Artículo 9",
+    "explicacion": "Los interinos ingresan provisionalmente por razones de emergencia y falta de personal capacitado, careciendo de formación pedagógica regular."
+  },
+  {
+    "id": 7,
+    "categoria": "Clases de maestros",
+    "dificultad": "Intermedio",
+    "pregunta": "Según el artículo 10, ¿cuándo un maestro interino puede ser considerado maestro titular?",
+    "opciones": [
+      "Después de 5 años de servicio sin rendir examen.",
+      "Después de 10 años de servicios docentes y de aprobar un examen de capacidad.",
+      "Después de obtener únicamente el título de bachiller.",
+      "Después de ser designado como director por una junta vecinal."
+    ],
+    "correcta": 1,
+    "fundamento": "Artículo 10",
+    "explicacion": "El maestro titular es el interino que después de diez años de servicios docentes aprueba un examen de capacidad."
+  },
+  {
+    "id": 8,
+    "categoria": "Inscripción en el Escalafón",
+    "dificultad": "Básico",
+    "pregunta": "¿Para qué es requisito la inscripción en el Escalafón según el artículo 12?",
+    "opciones": [
+      "Para gozar de garantías, derechos y recompensas del personal de carrera.",
+      "Para evitar toda evaluación anual.",
+      "Para reemplazar la formación pedagógica.",
+      "Para cambiar automáticamente de unidad educativa cada año."
+    ],
+    "correcta": 0,
+    "fundamento": "Artículo 12",
+    "explicacion": "La inscripción es requisito para el goce de garantías, derechos y recompensas que reconoce el Reglamento."
+  },
+  {
+    "id": 9,
+    "categoria": "Inscripción en el Escalafón",
+    "dificultad": "Intermedio",
+    "pregunta": "Según el artículo 14, ¿cuándo tienen opción de inscripción en el Escalafón los maestros interinos?",
+    "opciones": [
+      "Desde el primer día de trabajo, sin requisitos.",
+      "Después de cumplir cinco años de servicio y satisfacer los requisitos establecidos.",
+      "Después de cumplir veinte años de servicio.",
+      "Únicamente cuando ocupan un cargo directivo."
+    ],
+    "correcta": 1,
+    "fundamento": "Artículo 14",
+    "explicacion": "Los maestros interinos pueden optar a la inscripción después de cumplir cinco años de servicio y cumplir requisitos documentales y de idoneidad."
+  },
+  {
+    "id": 10,
+    "categoria": "Jerarquías y categorías",
+    "dificultad": "Básico",
+    "pregunta": "Según el artículo 18, las promociones de categoría se dan principalmente en función de:",
+    "opciones": [
+      "La antigüedad en el servicio.",
+      "La cantidad de estudiantes inscritos.",
+      "El tamaño de la unidad educativa.",
+      "La distancia entre domicilio y escuela."
+    ],
+    "correcta": 0,
+    "fundamento": "Artículo 18",
+    "explicacion": "El artículo 18 relaciona las promociones de categoría con la antigüedad en el servicio."
+  },
+  {
+    "id": 11,
+    "categoria": "Jerarquías y categorías",
+    "dificultad": "Básico",
+    "pregunta": "¿Cuántas promociones de categoría establece el artículo 19 para recompensar el tiempo de servicio?",
+    "opciones": [
+      "Tres promociones.",
+      "Cuatro promociones.",
+      "Cinco promociones.",
+      "Siete promociones."
+    ],
+    "correcta": 2,
+    "fundamento": "Artículo 19",
+    "explicacion": "Se establece una escala de cinco promociones de categoría para recompensar el tiempo de servicio."
+  },
+  {
+    "id": 12,
+    "categoria": "Calificación de méritos",
+    "dificultad": "Intermedio",
+    "pregunta": "Según el artículo 24, ¿qué aspecto forma parte de la valoración cuantitativa de los méritos del maestro?",
+    "opciones": [
+      "Color del uniforme institucional.",
+      "Estudios y títulos profesionales.",
+      "Cantidad de mobiliario del aula.",
+      "Número de feriados regionales."
+    ],
+    "correcta": 1,
+    "fundamento": "Artículo 24",
+    "explicacion": "La valoración cuantitativa incluye estudios y títulos profesionales, condiciones personales y docentes, tiempo de servicios, méritos generales y deméritos."
+  },
+  {
+    "id": 13,
+    "categoria": "Calificación de méritos",
+    "dificultad": "Intermedio",
+    "pregunta": "¿Cómo se califica el tiempo de servicios según el artículo 27?",
+    "opciones": [
+      "Con un punto por cada trimestre de trabajo.",
+      "Con cinco puntos por cada mes de trabajo.",
+      "Con diez puntos por cada gestión escolar.",
+      "No se asigna puntaje al tiempo de servicios."
+    ],
+    "correcta": 0,
+    "fundamento": "Artículo 27",
+    "explicacion": "El tiempo de servicios se califica con la asignación de un punto por cada trimestre de trabajo."
+  },
+  {
+    "id": 14,
+    "categoria": "Promociones de categoría",
+    "dificultad": "Básico",
+    "pregunta": "Según el artículo 37, ¿qué porcentaje de bonificación corresponde a la tercera categoría?",
+    "opciones": [
+      "30%",
+      "45%",
+      "60%",
+      "100%"
+    ],
+    "correcta": 2,
+    "fundamento": "Artículo 37",
+    "explicacion": "La tercera categoría asigna una bonificación del 60% sobre el haber básico."
+  },
+  {
+    "id": 15,
+    "categoria": "Promociones de categoría",
+    "dificultad": "Intermedio",
+    "pregunta": "Según el artículo 38, los maestros normalistas perciben la bonificación de quinta categoría:",
+    "opciones": [
+      "Desde su iniciación en la carrera.",
+      "Solo después de cinco años cumplidos.",
+      "Solo después de aprobar examen de dirección.",
+      "Únicamente al jubilarse."
+    ],
+    "correcta": 0,
+    "fundamento": "Artículo 38",
+    "explicacion": "Los maestros normalistas perciben la bonificación de quinta categoría desde su iniciación en la carrera."
+  },
+  {
+    "id": 16,
+    "categoria": "Promociones de categoría",
+    "dificultad": "Intermedio",
+    "pregunta": "Según el artículo 39, ¿a los cuántos años ascienden a primera categoría los maestros interinos, titulares y funcionarios administrativos?",
+    "opciones": [
+      "A los 15 años cumplidos.",
+      "A los 20 años cumplidos.",
+      "A los 25 años cumplidos.",
+      "A los 30 años cumplidos."
+    ],
+    "correcta": 2,
+    "fundamento": "Artículo 39",
+    "explicacion": "La primera categoría corresponde a los 25 años cumplidos para interinos, titulares y administrativos."
+  },
+  {
+    "id": 17,
+    "categoria": "Examen voluntario",
+    "dificultad": "Avanzado",
+    "pregunta": "Según el artículo 40, ¿con cuántos años y examen aprobado puede un maestro normalista acceder a la cuarta categoría?",
+    "opciones": [
+      "Con 4 años y examen aprobado.",
+      "Con 8 años y examen aprobado.",
+      "Con 12 años y examen aprobado.",
+      "Con 16 años y examen aprobado."
+    ],
+    "correcta": 0,
+    "fundamento": "Artículo 40",
+    "explicacion": "Para maestros normalistas, la cuarta categoría puede obtenerse con 4 años y examen aprobado."
+  },
+  {
+    "id": 18,
+    "categoria": "Examen voluntario",
+    "dificultad": "Avanzado",
+    "pregunta": "Según el artículo 40, para maestros interinos y titulares, ¿qué promoción puede obtenerse con 18 años y examen aprobado?",
+    "opciones": [
+      "Tercera categoría.",
+      "Segunda categoría.",
+      "Primera categoría.",
+      "Quinta categoría."
+    ],
+    "correcta": 1,
+    "fundamento": "Artículo 40",
+    "explicacion": "Para maestros interinos y titulares, la segunda categoría puede obtenerse con 18 años y examen aprobado."
+  },
+  {
+    "id": 19,
+    "categoria": "Examen voluntario",
+    "dificultad": "Intermedio",
+    "pregunta": "Según el artículo 41, ¿qué institución atiende los exámenes voluntarios para promoción de categoría?",
+    "opciones": [
+      "La Dirección Distrital sin participación técnica.",
+      "El Instituto de Investigaciones Pedagógicas.",
+      "La junta escolar de cada unidad educativa.",
+      "El tribunal electoral departamental."
+    ],
+    "correcta": 1,
+    "fundamento": "Artículo 41",
+    "explicacion": "Los exámenes voluntarios son atendidos por el Instituto de Investigaciones Pedagógicas conforme al calendario dispuesto."
+  },
+  {
+    "id": 20,
+    "categoria": "Examen voluntario",
+    "dificultad": "Básico",
+    "pregunta": "Según el artículo 42, si un postulante no aprueba el examen de promoción de categoría, tiene opción a:",
+    "opciones": [
+      "Ser retirado definitivamente del servicio.",
+      "Ser promovido por el cómputo de antigüedad en el servicio.",
+      "Perder todos los años de servicio acumulados.",
+      "Rendir únicamente examen oral de inmediato."
+    ],
+    "correcta": 1,
+    "fundamento": "Artículo 42",
+    "explicacion": "Quienes no aprueban el examen conservan la opción de promoción por cómputo de antigüedad."
+  },
+  {
+    "id": 21,
+    "categoria": "Comisiones calificadoras",
+    "dificultad": "Intermedio",
+    "pregunta": "Según el artículo 46, la calificación de los servicios docentes se efectúa por:",
+    "opciones": [
+      "Comisiones Calificadoras Distritales y Comisión Nacional del Escalafón.",
+      "Únicamente por el director de cada unidad educativa.",
+      "Solo por estudiantes y padres de familia.",
+      "Una comisión privada sin relación con el Escalafón."
+    ],
+    "correcta": 0,
+    "fundamento": "Artículo 46",
+    "explicacion": "El Reglamento establece Comisiones Calificadoras Distritales y la Comisión Nacional del Escalafón."
+  },
+  {
+    "id": 22,
+    "categoria": "Comisiones calificadoras",
+    "dificultad": "Avanzado",
+    "pregunta": "Según el artículo 50, ¿dentro de qué plazo puede apelar el maestro ante la Comisión Nacional por calificación inexacta o inequitativa?",
+    "opciones": [
+      "Dentro de 3 días.",
+      "Dentro de 10 días a partir de su notificación.",
+      "Dentro de 30 días después del cierre de gestión.",
+      "No existe derecho de apelación."
+    ],
+    "correcta": 1,
+    "fundamento": "Artículo 50",
+    "explicacion": "El maestro puede apelar dentro del término de diez días a partir de su notificación."
+  },
+  {
+    "id": 23,
+    "categoria": "Ascensos de jerarquía",
+    "dificultad": "Intermedio",
+    "pregunta": "Según el artículo 53, los ascensos jerárquicos en la docencia se determinan por:",
+    "opciones": [
+      "Sorteo, edad y preferencia personal.",
+      "Compulsa de méritos, años de servicio y, si corresponde, examen de competencia.",
+      "Votación estudiantil obligatoria.",
+      "Solo por antigüedad sin evaluar méritos."
+    ],
+    "correcta": 1,
+    "fundamento": "Artículo 53",
+    "explicacion": "Los ascensos jerárquicos se determinan por compulsa de méritos, años de servicio y, en casos necesarios, examen de competencia."
+  },
+  {
+    "id": 24,
+    "categoria": "Ascensos de jerarquía",
+    "dificultad": "Avanzado",
+    "pregunta": "Según el artículo 54, para ser Director de Escuela se requiere, entre otros aspectos:",
+    "opciones": [
+      "No menos de 5 años de servicio y no menos de 100 puntos de méritos.",
+      "No menos de 15 años de servicio y 200 puntos de méritos.",
+      "Únicamente ser mayor de 18 años.",
+      "Solamente haber ejercido funciones administrativas."
+    ],
+    "correcta": 0,
+    "fundamento": "Artículo 54",
+    "explicacion": "Para ser Director de Escuela se exige formación pedagógica, capacidad directiva, no menos de cinco años de servicio y no menos de cien puntos de méritos."
+  },
+  {
+    "id": 25,
+    "categoria": "Inamovilidad docente",
+    "dificultad": "Intermedio",
+    "pregunta": "Según el artículo 73, los maestros inscritos en el Escalafón son inamovibles en la función docente. ¿Qué implica esto?",
+    "opciones": [
+      "Que no pueden ser destituidos o suspendidos sino mediante proceso y sentencia correspondiente.",
+      "Que nunca pueden cambiar de unidad educativa por ningún motivo.",
+      "Que no deben rendir evaluaciones ni presentar documentos.",
+      "Que están exentos de toda responsabilidad disciplinaria."
+    ],
+    "correcta": 0,
+    "fundamento": "Artículo 73",
+    "explicacion": "La inamovilidad protege la función docente, pero no impide sanciones cuando existe proceso y sentencia conforme al Reglamento."
+  }
+]

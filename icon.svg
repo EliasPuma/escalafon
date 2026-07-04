@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" role="img" aria-label="Icono del simulador">
+  <defs>
+    <linearGradient id="bg" x1="0" x2="1" y1="0" y2="1">
+      <stop offset="0" stop-color="#1976ff"/>
+      <stop offset="1" stop-color="#0b2f6f"/>
+    </linearGradient>
+    <linearGradient id="gold" x1="0" x2="1" y1="0" y2="1">
+      <stop offset="0" stop-color="#fff56b"/>
+      <stop offset="1" stop-color="#ff9d1c"/>
+    </linearGradient>
+  </defs>
+  <rect width="256" height="256" rx="56" fill="url(#bg)"/>
+  <circle cx="190" cy="66" r="33" fill="url(#gold)"/>
+  <path fill="#fff" d="M60 83c0-12 10-22 22-22h72c8 0 15 7 15 15v101c0 8-7 15-15 15H82c-12 0-22-10-22-22V83Zm24 0v86h61V85H84v-2Zm12 22h36v14H96v-14Zm0 29h36v14H96v-14Z"/>
+  <path fill="#fff" d="m186 64 35 16-35 16-35-16 35-16Zm-22 28 22 10 22-10v25c-5 9-13 14-22 14s-17-5-22-14V92Z"/>
+</svg>

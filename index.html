@@ -1,0 +1,140 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="theme-color" content="#0b3b84" />
+  <meta name="description" content="Simulador interactivo con lectura por voz para ascenso de categoría del Magisterio boliviano." />
+  <link rel="manifest" href="manifest.webmanifest" />
+  <link rel="icon" href="icon.svg" type="image/svg+xml" />
+  <link rel="stylesheet" href="styles.css" />
+  <title>Simulador Interactivo | Ascenso de Categoría 2026</title>
+</head>
+<body>
+  <header class="topbar">
+    <button class="icon-button" id="menuButton" aria-label="Abrir panel de opciones">
+      <span></span><span></span><span></span>
+    </button>
+
+    <div class="brand" aria-label="Simulador interactivo">
+      <img src="icon.svg" alt="" width="42" height="42" />
+      <div>
+        <strong>Simulador Interactivo</strong>
+        <small>Ascenso de Categoría 2026</small>
+      </div>
+    </div>
+
+    <div class="user-chip" title="Modo demo para GitHub Pages">Demo GitHub</div>
+  </header>
+
+  <main class="layout">
+    <section class="exam-column">
+      <section class="hero-card" aria-label="Panel principal del simulador">
+        <div class="hero-copy">
+          <p class="eyebrow">Magisterio boliviano</p>
+          <h1>Practica con preguntas, respuestas y audio</h1>
+          <p>El sistema carga preguntas por AJAX, lee la pregunta y las opciones en voz alta, evalúa la respuesta y guarda tu avance.</p>
+        </div>
+        <div class="hero-badge" aria-hidden="true">2026+</div>
+      </section>
+
+      <section class="status-card" aria-label="Estado del simulacro">
+        <div class="timer-box">
+          <span class="label">Tiempo</span>
+          <strong id="timer">02:10:00</strong>
+        </div>
+
+        <button class="round-button" id="timerToggle" type="button" aria-label="Iniciar o pausar temporizador">
+          <span id="timerIcon">▶</span>
+        </button>
+
+        <div class="counter-box">
+          <span class="label">Avance</span>
+          <strong id="counter">0/0</strong>
+        </div>
+
+        <div class="progress-ring" id="progressRing" aria-label="Progreso circular">
+          <span id="progressPercent">0%</span>
+        </div>
+      </section>
+
+      <section class="question-panel" aria-live="polite">
+        <div class="category-pill" id="category">Cargando...</div>
+
+        <article class="question-box">
+          <div class="question-meta">
+            <span id="questionNumber">Pregunta 0</span>
+            <span id="difficulty">Nivel demo</span>
+          </div>
+          <h2 id="questionText">Cargando preguntas...</h2>
+          <p class="source" id="sourceText">Fuente: Reglamento del Escalafón Nacional del Servicio de Educación.</p>
+        </article>
+
+        <div class="answers" id="answers" role="radiogroup" aria-label="Opciones de respuesta"></div>
+
+        <section class="feedback" id="feedback" hidden>
+          <strong id="feedbackTitle"></strong>
+          <p id="feedbackText"></p>
+        </section>
+
+        <div class="controls">
+          <button class="btn primary" type="button" id="readQuestion">🔊 Leer pregunta</button>
+          <button class="btn ghost" type="button" id="readExplanation">📘 Leer explicación</button>
+          <button class="btn ghost" type="button" id="stopVoice">⏹ Detener audio</button>
+          <button class="btn success" type="button" id="nextQuestion">Siguiente ➜</button>
+        </div>
+      </section>
+    </section>
+
+    <aside class="side-panel" id="sidePanel" aria-label="Panel de herramientas">
+      <div class="side-card score-card">
+        <span>Puntaje</span>
+        <strong id="score">0/0</strong>
+        <small id="scoreDetail">Responde para iniciar tu registro.</small>
+      </div>
+
+      <div class="side-card">
+        <h3>Audio</h3>
+        <label class="switch-line">
+          <span>Leer automáticamente cada pregunta</span>
+          <input type="checkbox" id="autoRead" />
+        </label>
+
+        <label class="field-label" for="voiceSelect">Voz del navegador</label>
+        <select id="voiceSelect"></select>
+
+        <label class="field-label" for="rateRange">Velocidad: <span id="rateValue">0.95</span></label>
+        <input type="range" id="rateRange" min="0.65" max="1.25" step="0.05" value="0.95" />
+      </div>
+
+      <div class="side-card">
+        <h3>Herramientas</h3>
+        <button class="btn full" type="button" id="readAllCurrent">🔈 Leer pregunta y opciones</button>
+        <button class="btn full" type="button" id="shuffleQuestions">🔀 Mezclar preguntas</button>
+        <button class="btn full danger" type="button" id="restartExam">↻ Reiniciar simulacro</button>
+      </div>
+
+      <div class="side-card mini-list">
+        <h3>Tecnologías usadas</h3>
+        <span>HTML5</span>
+        <span>CSS3 responsive</span>
+        <span>JavaScript ES6</span>
+        <span>AJAX / Fetch API</span>
+        <span>Web Speech API</span>
+        <span>Web Audio API</span>
+        <span>LocalStorage</span>
+        <span>PWA / Service Worker</span>
+      </div>
+    </aside>
+  </main>
+
+  <template id="answerTemplate">
+    <button class="answer" type="button">
+      <span class="letter"></span>
+      <span class="answer-text"></span>
+    </button>
+  </template>
+
+  <script src="app.js" defer></script>
+</body>
+</html>
